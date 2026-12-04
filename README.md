@@ -1,43 +1,69 @@
-# Coleta Fundamentus para a planilha de Ranking de Ações
+# b3-fundamentals-feed
 
-O Fundamentus recusa requisições dos servidores do Google (HTTP 403). Por isso a coleta roda aqui,
-no GitHub Actions, e a planilha lê os CSVs gerados em `data/`.
+Daily pipeline that collects fundamentals, sector mapping and dividend history for B3-listed stocks
+from [Fundamentus](https://fundamentus.com.br) and publishes them as CSV files in `data/`.
 
-## O que roda
+The files are meant to be read by a spreadsheet or any other client over
+`https://raw.githubusercontent.com/<owner>/<repo>/main/data/<file>`.
 
-`.github/workflows/coletar.yml` executa `scripts/coletar.py` em dias úteis às 19:30 (Brasília):
+## Why this exists
 
-| Arquivo | Conteúdo | Frequência |
+Fundamentus rejects requests coming from Google's servers (HTTP 403), so a Google Sheets script cannot
+fetch it directly. GitHub Actions runners can. This repository does the collection and stores the results.
+Clients then read plain CSV files from GitHub.
+
+## Output
+
+| File | Content | Refresh |
 |---|---|---|
-| `data/fundamentus.csv` | tabela geral (P/L, P/VP, DY, ROIC, EV/EBIT, liquidez...) | todo dia útil |
-| `data/setores.csv` | papel → setor | a cada 6 dias |
-| `data/proventos.csv` | proventos por ação dos últimos 6 anos, papéis com liquidez ≥ R$ 50 mil | a cada 6 dias |
-| `data/meta.json` | data e contagem de cada coleta, erros da última execução | todo dia útil |
+| `data/fundamentus.csv` | Market-wide table: price, P/E, P/B, dividend yield, ROIC, EV/EBIT, liquidity, 5-year revenue growth, etc. | Every business day |
+| `data/setores.csv` | Ticker → sector, as classified by Fundamentus | Every 6 days |
+| `data/proventos.csv` | Dividends and interest on equity per share, last 6 years, for tickers with average daily volume ≥ R$ 50,000 | Every 6 days |
+| `data/meta.json` | Timestamp and count of each dataset, plus errors from the last run | Every run |
 
-Uma etapa que falha não apaga o arquivo anterior dela.
+Conventions:
 
-## Instalação
+- Decimal point is `.`. Percentages are stored as fractions (`0.1126` means 11.26%).
+- Dates are ISO 8601 (`YYYY-MM-DD`). Timestamps are UTC.
+- `proventos.csv` values are per share, already divided by the "per how many shares" factor Fundamentus reports.
 
-1. Crie um repositório no GitHub. Pode ser privado.
-2. Envie para ele estes arquivos, mantendo as pastas: `.github/workflows/coletar.yml`, `scripts/coletar.py`, `README.md`.
-   Pela web: *Add file > Upload files* e arraste `scripts/` e `README.md`. A pasta `.github` fica oculta no
-   Windows e no macOS, então crie o workflow por *Add file > Create new file*, com o nome
-   `.github/workflows/coletar.yml`, e cole o conteúdo.
-3. Aba *Actions* > *Coletar Fundamentus* > *Run workflow*, marque **Refazer setores e proventos agora** e rode.
-   A primeira execução leva de 15 a 20 minutos, porque busca os proventos papel por papel com pausa de 2,5 s.
-4. Confira se `data/` apareceu com os quatro arquivos.
-5. Na planilha:
-   - Extensões > Apps Script: substitua o código pelo `Ranking.gs` novo e salve.
-   - `Config!B17`: `seu-usuario/nome-do-repo`. `Config!B18`: a branch (padrão `main`).
-   - Repositório privado: recarregue a planilha e use o menu *Ranking > Definir token GitHub*. Crie o token em
-     GitHub > Settings > Developer settings > Fine-grained tokens, com acesso só a este repositório e
-     permissão *Contents: Read-only*.
-   - Rode a função `configurar`.
+If a step fails, its previous file is kept unchanged and the error is recorded in `meta.json`.
 
-## Problemas comuns
+## How it runs
 
-- **`git push` falha com 403 no workflow**: Settings > Actions > General > Workflow permissions > *Read and write permissions*.
-- **Planilha mostra 404**: repositório ou branch errados em `Config!B17:B18`, ou repo privado sem token.
-- **Workflow desativado**: em repositórios públicos o GitHub desativa agendamentos após 60 dias sem atividade.
-  Reative em *Actions*.
-- **Muitas falhas de proventos**: o Fundamentus devolve página vazia em rajadas. Aumente `PAUSA` em `scripts/coletar.py`.
+`.github/workflows/coletar.yml` runs `scripts/coletar.py` on business days at 22:30 UTC (19:30 in Brasília),
+after the market closes. The script only depends on `requests`.
+
+Requests to Fundamentus are sequential, with a 2.5-second pause and exponential backoff on failure.
+A full dividend refresh covers about 300 tickers and takes 15 to 20 minutes.
+
+To run it manually: *Actions* > *Coletar Fundamentus* > *Run workflow*. Check **Refazer setores e proventos agora**
+to force the sector and dividend steps outside their 6-day window.
+
+### Environment variables
+
+| Variable | Default | Effect |
+|---|---|---|
+| `FORCAR` | empty | `1` forces the sector and dividend steps |
+| `LIQ_MIN_PROV` | `50000` | Minimum average daily volume (R$) for collecting dividends |
+| `SAIDA` | `data` | Output directory |
+
+## Setup in a fork
+
+1. Fork or copy this repository. Keep `.github/workflows/coletar.yml` and `scripts/coletar.py` in these paths.
+2. *Settings* > *Actions* > *General* > *Workflow permissions*: select **Read and write permissions**, so the workflow can commit `data/`.
+3. Run the workflow manually once with the force option checked.
+
+## Troubleshooting
+
+- **`git push` fails with 403**: workflow permissions are read-only. See step 2 above.
+- **Many dividend failures**: Fundamentus returns empty pages under bursts. Increase `PAUSA` in `scripts/coletar.py`.
+- **Workflow disabled**: GitHub disables scheduled workflows in public repositories after 60 days without activity. Re-enable it in *Actions*.
+- **Missing columns error**: Fundamentus changed its table headers. Update `FUND_COLS` in `scripts/coletar.py`.
+
+## Data source and disclaimer
+
+All data comes from Fundamentus, which has no official API. Their HTML may change without notice and break
+the collector. Data is redistributed as collected, without validation or adjustment for splits.
+
+This repository is not affiliated with Fundamentus or B3. Nothing here is investment advice.
