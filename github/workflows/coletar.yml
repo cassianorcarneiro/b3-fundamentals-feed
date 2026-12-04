@@ -1,0 +1,45 @@
+name: Coletar Fundamentus
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"      # 19:30 de Brasília, dias úteis
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Refazer setores e proventos agora"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Coletar
+        id: coleta
+        continue-on-error: true      # grava o que deu certo mesmo se uma etapa falhar
+        env:
+          FORCAR: ${{ inputs.forcar && '1' || '' }}
+        run: python scripts/coletar.py
+      - name: Publicar dados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Dados $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+      - name: Falhar se a coleta falhou
+        if: steps.coleta.outcome == 'failure'
+        run: exit 1
