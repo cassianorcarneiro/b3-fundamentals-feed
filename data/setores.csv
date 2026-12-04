@@ -1,0 +1,399 @@
+papel,setor
+AGXY3,Agropecuária
+TTEN3,Agropecuária
+SLCE3,Agropecuária
+AGRO3,Agropecuária
+SOJA3,Agropecuária
+LAND3,Agropecuária
+AMBP3,Água e Saneamento
+CASN3,Água e Saneamento
+SBSP3,Água e Saneamento
+CASN4,Água e Saneamento
+CSMG3,Água e Saneamento
+SAPR4,Água e Saneamento
+SAPR11,Água e Saneamento
+SAPR3,Água e Saneamento
+ORVR3,Água e Saneamento
+JALL3,Alimentos Processados
+BEEF3,Alimentos Processados
+FASA3,Alimentos Processados
+BAUH4,Alimentos Processados
+MNPR3,Alimentos Processados
+SMTO3,Alimentos Processados
+MDIA3,Alimentos Processados
+JOPA4,Alimentos Processados
+JOPA3,Alimentos Processados
+CAML3,Alimentos Processados
+MBRF3,Alimentos Processados
+AMOB3,Automóveis e Motocicletas
+PLAS3,Automóveis e Motocicletas
+LEVE3,Automóveis e Motocicletas
+MYPK3,Automóveis e Motocicletas
+ABEV3,Bebidas
+MGLU3,Comércio
+EPAR3,Comércio
+AMAR3,Comércio
+LJQQ3,Comércio
+AMER3,Comércio
+BHIA3,Comércio
+RIAA3,Comércio
+SBFG3,Comércio
+CEAB3,Comércio
+VSTE3,Comércio
+ALLD3,Comércio
+LREN3,Comércio
+WLMM4,Comércio
+WLMM3,Comércio
+CGRA4,Comércio
+CGRA3,Comércio
+AZZA3,Comércio
+AUAU3,Comércio
+ESPA3,Comércio
+VVEO3,Comércio e Distribuição
+PCAR3,Comércio e Distribuição
+PGMN3,Comércio e Distribuição
+PFRM3,Comércio e Distribuição
+GMAT3,Comércio e Distribuição
+HYPE3,Comércio e Distribuição
+DMVF3,Comércio e Distribuição
+BLAU3,Comércio e Distribuição
+ASAI3,Comércio e Distribuição
+PNVL3,Comércio e Distribuição
+RADL3,Comércio e Distribuição
+MLAS3,Computadores e Equipamentos
+INTB3,Computadores e Equipamentos
+POSI3,Computadores e Equipamentos
+MRVE3,Construção Civil
+FIEI3,Construção Civil
+VIVR3,Construção Civil
+TCSA3,Construção Civil
+AVLL3,Construção Civil
+GFSA3,Construção Civil
+JFEN3,Construção Civil
+PDGR3,Construção Civil
+RSID3,Construção Civil
+PLPL3,Construção Civil
+JHSF3,Construção Civil
+MDNE3,Construção Civil
+CALI3,Construção Civil
+TEND3,Construção Civil
+CYRE4,Construção Civil
+MELK3,Construção Civil
+CYRE3,Construção Civil
+MTRE3,Construção Civil
+LAVV3,Construção Civil
+EVEN3,Construção Civil
+DIRR3,Construção Civil
+TRIS3,Construção Civil
+EZTC3,Construção Civil
+CURY3,Construção Civil
+HBOR3,Construção Civil
+AZEV3,Construção e Engenharia
+PTBL3,Construção e Engenharia
+AZEV4,Construção e Engenharia
+HAGA4,Construção e Engenharia
+HAGA3,Construção e Engenharia
+SOND5,Construção e Engenharia
+SOND6,Construção e Engenharia
+ETER3,Construção e Engenharia
+ATED3,Diversos
+OBTC3,Diversos
+BIED3,Diversos
+VTRU3,Diversos
+DOTZ3,Diversos
+MOVI3,Diversos
+SEER3,Diversos
+ANIM3,Diversos
+RENT4,Diversos
+MILS3,Diversos
+RENT3,Diversos
+COGN3,Diversos
+VAMO3,Diversos
+CSED3,Diversos
+YDUQ3,Diversos
+ARML3,Diversos
+GEPA3,Energia Elétrica
+GEPA4,Energia Elétrica
+AURE3,Energia Elétrica
+EMAE4,Energia Elétrica
+RNEW3,Energia Elétrica
+CEED3,Energia Elétrica
+RNEW4,Energia Elétrica
+LIGT3,Energia Elétrica
+COCE3,Energia Elétrica
+COCE5,Energia Elétrica
+EQMA3B,Energia Elétrica
+CMIG4,Energia Elétrica
+ISAE4,Energia Elétrica
+CLSC3,Energia Elétrica
+CEEB5,Energia Elétrica
+CLSC4,Energia Elétrica
+AXIA3,Energia Elétrica
+AXIA7,Energia Elétrica
+EQPA3,Energia Elétrica
+ISAE3,Energia Elétrica
+CEEB3,Energia Elétrica
+TAEE11,Energia Elétrica
+TAEE3,Energia Elétrica
+TAEE4,Energia Elétrica
+CPFE3,Energia Elétrica
+CMIG3,Energia Elétrica
+EKTR4,Energia Elétrica
+EGIE3,Energia Elétrica
+CEBR5,Energia Elétrica
+EQPA7,Energia Elétrica
+EQPA6,Energia Elétrica
+CEBR3,Energia Elétrica
+ENMT4,Energia Elétrica
+EQPA5,Energia Elétrica
+ALUP4,Energia Elétrica
+ENMT3,Energia Elétrica
+ALUP11,Energia Elétrica
+CEBR6,Energia Elétrica
+ALUP3,Energia Elétrica
+AFLT3,Energia Elétrica
+REDE3,Energia Elétrica
+CPLE3,Energia Elétrica
+ENGI4,Energia Elétrica
+CBEE3,Energia Elétrica
+ENGI11,Energia Elétrica
+ENGI3,Energia Elétrica
+GPAR3,Energia Elétrica
+EQTL3,Energia Elétrica
+ENEV3,Energia Elétrica
+BALM4,Equipamentos
+BALM3,Equipamentos
+SCAR3,Exploração de Imóveis
+NEXP3,Exploração de Imóveis
+GSHP3,Exploração de Imóveis
+IGBR3,Exploração de Imóveis
+HBTS5,Exploração de Imóveis
+LOGG3,Exploração de Imóveis
+IGTI3,Exploração de Imóveis
+IGTI11,Exploração de Imóveis
+HBRE3,Exploração de Imóveis
+LPSB3,Exploração de Imóveis
+SYNE3,Exploração de Imóveis
+MULT3,Exploração de Imóveis
+ALOS3,Exploração de Imóveis
+CGAS5,Gás
+CGAS3,Gás
+PASS3,Gás
+CEGR3,Gás
+PEAB3,Holdings Diversificadas
+PEAB4,Holdings Diversificadas
+SIMH3,Holdings Diversificadas
+MEAL3,Hoteis e Restaurantes
+HOOT4,Hoteis e Restaurantes
+BSLI3,Intermediários Financeiros
+BSLI4,Intermediários Financeiros
+PINE3,Intermediários Financeiros
+BRSR6,Intermediários Financeiros
+BGIP4,Intermediários Financeiros
+BNBR3,Intermediários Financeiros
+PINE4,Intermediários Financeiros
+BRSR5,Intermediários Financeiros
+BMGB4,Intermediários Financeiros
+BRSR3,Intermediários Financeiros
+BAZA3,Intermediários Financeiros
+BBDC3,Intermediários Financeiros
+BGIP3,Intermediários Financeiros
+ABCB4,Intermediários Financeiros
+BBDC4,Intermediários Financeiros
+BMEB3,Intermediários Financeiros
+BBAS3,Intermediários Financeiros
+SANB4,Intermediários Financeiros
+SANB3,Intermediários Financeiros
+SANB11,Intermediários Financeiros
+BRBI11,Intermediários Financeiros
+BEES3,Intermediários Financeiros
+ITSA4,Intermediários Financeiros
+BEES4,Intermediários Financeiros
+ITSA3,Intermediários Financeiros
+BMEB4,Intermediários Financeiros
+BMIN4,Intermediários Financeiros
+BMIN3,Intermediários Financeiros
+ITUB4,Intermediários Financeiros
+ITUB3,Intermediários Financeiros
+RPAD6,Intermediários Financeiros
+RPAD3,Intermediários Financeiros
+BPAC5,Intermediários Financeiros
+RPAD5,Intermediários Financeiros
+BPAC11,Intermediários Financeiros
+BPAC3,Intermediários Financeiros
+DXCO3,Madeira e Papel
+MSPA4,Madeira e Papel
+EUCA4,Madeira e Papel
+EUCA3,Madeira e Papel
+SUZB3,Madeira e Papel
+RANI3,Madeira e Papel
+KLBN11,Madeira e Papel
+KLBN4,Madeira e Papel
+KLBN3,Madeira e Papel
+TASA3,Máquinas e Equipamentos
+TASA4,Máquinas e Equipamentos
+NORD3,Máquinas e Equipamentos
+INEP4,Máquinas e Equipamentos
+INEP3,Máquinas e Equipamentos
+BDLL3,Máquinas e Equipamentos
+AERI3,Máquinas e Equipamentos
+BDLL4,Máquinas e Equipamentos
+ROMI3,Máquinas e Equipamentos
+SHUL4,Máquinas e Equipamentos
+EALT4,Máquinas e Equipamentos
+EALT3,Máquinas e Equipamentos
+MTSA4,Máquinas e Equipamentos
+KEPL3,Máquinas e Equipamentos
+WEGE3,Máquinas e Equipamentos
+SNSY5,Materiais Diversos
+RAPT3,Material de Transporte
+TUPY3,Material de Transporte
+RAPT4,Material de Transporte
+RCSL3,Material de Transporte
+RCSL4,Material de Transporte
+MWET4,Material de Transporte
+POMO3,Material de Transporte
+POMO4,Material de Transporte
+RSUL4,Material de Transporte
+FRAS3,Material de Transporte
+EMBJ3,Material de Transporte
+OFSA3,Medicamentos e Outros Produtos
+BIOM3,Medicamentos e Outros Produtos
+CBAV3,Mineração
+AURA33,Mineração
+BRAP3,Mineração
+BRAP4,Mineração
+CMIN3,Mineração
+VALE3,Mineração
+MAPT4,Outros
+MAPT3,Outros
+BLUT3,Outros
+BLUT4,Outros
+FIGE3,Outros
+BRAV3,"Petróleo, Gás e Biocombustíveis"
+CSAN3,"Petróleo, Gás e Biocombustíveis"
+AZTE3,"Petróleo, Gás e Biocombustíveis"
+LUPA3,"Petróleo, Gás e Biocombustíveis"
+RAIZ4,"Petróleo, Gás e Biocombustíveis"
+RPMG3,"Petróleo, Gás e Biocombustíveis"
+OSXB3,"Petróleo, Gás e Biocombustíveis"
+PETR4,"Petróleo, Gás e Biocombustíveis"
+PETR3,"Petróleo, Gás e Biocombustíveis"
+RECV3,"Petróleo, Gás e Biocombustíveis"
+VBBR3,"Petróleo, Gás e Biocombustíveis"
+UGPA3,"Petróleo, Gás e Biocombustíveis"
+PRIO3,"Petróleo, Gás e Biocombustíveis"
+OPCT3,"Petróleo, Gás e Biocombustíveis"
+IRBR3,Previdência e Seguros
+WIZC3,Previdência e Seguros
+PSSA3,Previdência e Seguros
+BBSE3,Previdência e Seguros
+CXSE3,Previdência e Seguros
+BOBR4,Produtos de Uso Pessoal e de Limpeza
+CASH3,Programas e Serviços
+WEST3,Programas e Serviços
+ENJU3,Programas e Serviços
+WDCN3,Programas e Serviços
+IFCM3,Programas e Serviços
+TOKY3,Programas e Serviços
+ECOM3,Programas e Serviços
+ARND3,Programas e Serviços
+TOTS3,Programas e Serviços
+BMOB3,Programas e Serviços
+LWSA3,Programas e Serviços
+CRPG6,Químicos
+CRPG5,Químicos
+FHER3,Químicos
+BRKM6,Químicos
+BRKM3,Químicos
+BRKM5,Químicos
+NUTR3,Químicos
+DEXP4,Químicos
+DEXP3,Químicos
+VITT3,Químicos
+UNIP5,Químicos
+UNIP3,Químicos
+UNIP6,Químicos
+HAPV3,Serv.Méd.Hospit. Análises e Diagnósticos
+QUAL3,Serv.Méd.Hospit. Análises e Diagnósticos
+DASA3,Serv.Méd.Hospit. Análises e Diagnósticos
+ONCO3,Serv.Méd.Hospit. Análises e Diagnósticos
+AALR3,Serv.Méd.Hospit. Análises e Diagnósticos
+MATD3,Serv.Méd.Hospit. Análises e Diagnósticos
+FLRY3,Serv.Méd.Hospit. Análises e Diagnósticos
+RDOR3,Serv.Méd.Hospit. Análises e Diagnósticos
+SAUD3,Serv.Méd.Hospit. Análises e Diagnósticos
+B1003,Serviços Diversos
+DTCY3,Serviços Diversos
+SEQL3,Serviços Diversos
+CTAX3,Serviços Diversos
+VLID3,Serviços Diversos
+CSUD3,Serviços Diversos
+GGPS3,Serviços Diversos
+PRNR3,Serviços Diversos
+ALPK3,Serviços Diversos
+PDTC3,Serviços Financeiros Diversos
+B3SA3,Serviços Financeiros Diversos
+CSNA3,Siderurgia e Metalurgia
+PMAM3,Siderurgia e Metalurgia
+MGEL4,Siderurgia e Metalurgia
+USIM3,Siderurgia e Metalurgia
+USIM5,Siderurgia e Metalurgia
+USIM6,Siderurgia e Metalurgia
+FESA4,Siderurgia e Metalurgia
+PATI3,Siderurgia e Metalurgia
+PATI4,Siderurgia e Metalurgia
+GOAU3,Siderurgia e Metalurgia
+GOAU4,Siderurgia e Metalurgia
+GGBR3,Siderurgia e Metalurgia
+GGBR4,Siderurgia e Metalurgia
+FESA3,Siderurgia e Metalurgia
+DOHL3,"Tecidos, Vestuário e Calçados"
+DOHL4,"Tecidos, Vestuário e Calçados"
+MNDL3,"Tecidos, Vestuário e Calçados"
+CEDO3,"Tecidos, Vestuário e Calçados"
+CEDO4,"Tecidos, Vestuário e Calçados"
+TXRX3,"Tecidos, Vestuário e Calçados"
+TXRX4,"Tecidos, Vestuário e Calçados"
+CTSA3,"Tecidos, Vestuário e Calçados"
+CTSA4,"Tecidos, Vestuário e Calçados"
+CTKA4,"Tecidos, Vestuário e Calçados"
+CTKA3,"Tecidos, Vestuário e Calçados"
+TECN3,"Tecidos, Vestuário e Calçados"
+CAMB3,"Tecidos, Vestuário e Calçados"
+GRND3,"Tecidos, Vestuário e Calçados"
+VULC3,"Tecidos, Vestuário e Calçados"
+VIVA3,"Tecidos, Vestuário e Calçados"
+ALPA3,"Tecidos, Vestuário e Calçados"
+TFCO4,"Tecidos, Vestuário e Calçados"
+ALPA4,"Tecidos, Vestuário e Calçados"
+TIMS3,Telecomunicações
+TELB4,Telecomunicações
+TELB3,Telecomunicações
+FIQE3,Telecomunicações
+VIVT3,Telecomunicações
+BRST3,Telecomunicações
+DESK3,Telecomunicações
+HBSA3,Transporte
+JSLG3,Transporte
+TPIS3,Transporte
+AZUL3,Transporte
+MOTV3,Transporte
+LUXM4,Transporte
+TGMA3,Transporte
+ECOR3,Transporte
+MRSA5B,Transporte
+MRSA6B,Transporte
+MRSA3B,Transporte
+RAIL3,Transporte
+LOGN3,Transporte
+UCAS3,Utilidades Domésticas
+HETA4,Utilidades Domésticas
+WHRL3,Utilidades Domésticas
+WHRL4,Utilidades Domésticas
+CVCB3,Viagens e Lazer
+RVEE3,Viagens e Lazer
+ESTR4,Viagens e Lazer
+BMKS3,Viagens e Lazer
+AHEB3,Viagens e Lazer
+SMFT3,Viagens e Lazer
