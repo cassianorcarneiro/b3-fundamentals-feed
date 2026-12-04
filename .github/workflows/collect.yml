@@ -1,12 +1,12 @@
-name: Coletar Fundamentus
+name: Collect Fundamentus data
 
 on:
   schedule:
-    - cron: "30 22 * * 1-5"      # 19:30 de Brasília, dias úteis
+    - cron: "30 22 * * 1-5"      # 19:30 Brasília time, business days
   workflow_dispatch:
     inputs:
-      forcar:
-        description: "Refazer setores e proventos agora"
+      force:
+        description: "Refresh sectors and dividends now"
         type: boolean
         default: false
 
@@ -14,11 +14,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: coleta
+  group: collect
   cancel-in-progress: false
 
 jobs:
-  coletar:
+  collect:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -27,24 +27,24 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests==2.32.3
-      - name: Coletar
-        id: coleta
-        continue-on-error: true      # grava o que deu certo mesmo se uma etapa falhar
+      - name: Collect
+        id: collect
+        continue-on-error: true      # publish whatever succeeded even if a step failed
         env:
-          FORCAR: ${{ inputs.forcar && '1' || '' }}
-        run: python scripts/coletar.py
-      - name: Publicar dados
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: python scripts/collect.py
+      - name: Publish data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add -A data
           git diff --cached --quiet && exit 0
-          git commit -m "Dados $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "Data $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do
             git pull --rebase origin "$GITHUB_REF_NAME" && git push && exit 0
             sleep 5
           done
           exit 1
-      - name: Falhar se a coleta falhou
-        if: steps.coleta.outcome == 'failure'
+      - name: Fail if collection failed
+        if: steps.collect.outcome == 'failure'
         run: exit 1
