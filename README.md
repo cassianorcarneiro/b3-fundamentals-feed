@@ -1,4 +1,4 @@
-# b3-fundamentals-feed
+# B3 Stock Screener
 
 A daily data feed of B3 stock fundamentals, and a Google Sheets screener built on top of it.
 
