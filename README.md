@@ -40,7 +40,7 @@ flowchart LR
     K --> R["Ranking"]
 ```
 
-1. **Collect.** On business days at 22:30 UTC, the workflow runs `scripts/collect.py`. It downloads the market table every run, and the sector pages and per-ticker dividend pages once every 6 days.
+1. **Collect.** On business days at 22:47 UTC, with a backup run the next morning at 10:17 UTC, the workflow runs `scripts/collect.py`. It downloads the market table every run, and the sector pages and per-ticker dividend pages once every 6 days.
 2. **Publish.** The workflow commits `data/` to `main`. The CSV files are now public at stable URLs.
 3. **Read.** In the spreadsheet, a time-driven trigger runs `updateData` every 4 hours. It reads the CSV files, aggregates dividends per ticker and writes the `Dados` sheet.
 4. **Calculate.** The `Calc` sheet has one row per ticker and one column per calculation step. Prices come from `GOOGLEFINANCE`, so valuations move with the market during the day.

@@ -2,7 +2,8 @@ name: Collect Fundamentus data
 
 on:
   schedule:
-    - cron: "30 22 * * 1-5"      # 19:30 Brasília time, business days
+    - cron: "47 22 * * 1-5"      # 19:47 Brasília time, business days
+    - cron: "17 10 * * 2-6"      # 07:17 Brasília time next morning: backup if the evening run fails or is dropped
   workflow_dispatch:
     inputs:
       force:
@@ -22,8 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install requests==2.32.3

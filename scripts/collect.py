@@ -58,9 +58,10 @@ _session = requests.Session()
 _session.headers.update(HEADERS)
 
 
-def fetch(path):
+def fetch(path, attempts=5):
+    """GET with exponential backoff. With 10 s connect timeouts, 5 attempts span ~2 min; 8 attempts, ~7 min."""
     last = ""
-    for attempt in range(5):
+    for attempt in range(attempts):
         try:
             r = _session.get(BASE + path, timeout=(10, 60))
             if r.status_code == 200:
@@ -72,8 +73,9 @@ def fetch(path):
                 last = f"HTTP {r.status_code}"
         except requests.RequestException as e:
             last = type(e).__name__
-        time.sleep(PAUSE * 2 ** attempt)
-    raise RuntimeError(f"{path}: {last}")
+        if attempt < attempts - 1:
+            time.sleep(PAUSE * 2 ** attempt)
+    raise RuntimeError(f"{path}: {last} after {attempts} attempts")
 
 
 def decode(r):
@@ -150,7 +152,9 @@ def map_market_table(rows):
 
 
 def collect_market_table():
-    rows = read_table(fetch("resultado.php"), r"papel")
+    # The market table is one request and the main dataset, so it gets a longer retry window:
+    # short Fundamentus outages (connection timeouts) usually clear within a few minutes.
+    rows = read_table(fetch("resultado.php", attempts=8), r"papel")
     if not rows:
         raise RuntimeError("market table not found")
     records = map_market_table(rows)
