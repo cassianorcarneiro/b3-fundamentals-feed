@@ -1,6 +1,6 @@
 {
  "market": {
-  "at": "2026-12-18T01:37:56+00:00",
+  "at": "2026-12-19T15:30:16+00:00",
   "count": 998
  },
  "sectors": {
@@ -295,9 +295,7 @@
   "min_volume": 50000.0
  },
  "last_run": {
-  "at": "2026-12-19T01:29:11+00:00",
-  "errors": [
-   "market: resultado.php: ConnectTimeout"
-  ]
+  "at": "2026-12-19T15:30:16+00:00",
+  "errors": []
  }
 }
