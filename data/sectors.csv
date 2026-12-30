@@ -39,8 +39,8 @@ BHIA3,Comércio
 RIAA3,Comércio
 SBFG3,Comércio
 CEAB3,Comércio
-VSTE3,Comércio
 ALLD3,Comércio
+VSTE3,Comércio
 LREN3,Comércio
 WLMM4,Comércio
 WLMM3,Comércio
@@ -56,8 +56,8 @@ PFRM3,Comércio e Distribuição
 HYPE3,Comércio e Distribuição
 GMAT3,Comércio e Distribuição
 DMVF3,Comércio e Distribuição
-ASAI3,Comércio e Distribuição
 PNVL3,Comércio e Distribuição
+ASAI3,Comércio e Distribuição
 BLAU3,Comércio e Distribuição
 RADL3,Comércio e Distribuição
 MLAS3,Computadores e Equipamentos
@@ -68,23 +68,23 @@ FIEI3,Construção Civil
 VIVR3,Construção Civil
 TCSA3,Construção Civil
 AVLL3,Construção Civil
-JFEN3,Construção Civil
 GFSA3,Construção Civil
+JFEN3,Construção Civil
 PDGR3,Construção Civil
 RSID3,Construção Civil
 MDNE3,Construção Civil
 CALI3,Construção Civil
-PLPL3,Construção Civil
 JHSF3,Construção Civil
+PLPL3,Construção Civil
 TEND3,Construção Civil
 EVEN3,Construção Civil
 CYRE4,Construção Civil
 CYRE3,Construção Civil
-MTRE3,Construção Civil
 MELK3,Construção Civil
+MTRE3,Construção Civil
 LAVV3,Construção Civil
-EZTC3,Construção Civil
 DIRR3,Construção Civil
+EZTC3,Construção Civil
 TRIS3,Construção Civil
 CURY3,Construção Civil
 HBOR3,Construção Civil
@@ -101,13 +101,13 @@ OBTC3,Diversos
 BIED3,Diversos
 VTRU3,Diversos
 DOTZ3,Diversos
-SEER3,Diversos
 MOVI3,Diversos
+SEER3,Diversos
 ANIM3,Diversos
-COGN3,Diversos
 RENT4,Diversos
-MILS3,Diversos
 RENT3,Diversos
+COGN3,Diversos
+MILS3,Diversos
 VAMO3,Diversos
 CSED3,Diversos
 YDUQ3,Diversos
@@ -116,8 +116,8 @@ GEPA3,Energia Elétrica
 GEPA4,Energia Elétrica
 AURE3,Energia Elétrica
 CEED3,Energia Elétrica
-RNEW3,Energia Elétrica
 RNEW4,Energia Elétrica
+RNEW3,Energia Elétrica
 LIGT3,Energia Elétrica
 COCE3,Energia Elétrica
 COCE5,Energia Elétrica
@@ -131,31 +131,30 @@ EQPA3,Energia Elétrica
 AXIA3,Energia Elétrica
 AXIA7,Energia Elétrica
 TAEE3,Energia Elétrica
-TAEE4,Energia Elétrica
 TAEE11,Energia Elétrica
-CPFE3,Energia Elétrica
 CEEB3,Energia Elétrica
+TAEE4,Energia Elétrica
+CPFE3,Energia Elétrica
+ISAE3,Energia Elétrica
 CMIG3,Energia Elétrica
 EKTR4,Energia Elétrica
-ISAE3,Energia Elétrica
-EGIE3,Energia Elétrica
-CEBR5,Energia Elétrica
 ENMT4,Energia Elétrica
-CEBR3,Energia Elétrica
+EGIE3,Energia Elétrica
 ENMT3,Energia Elétrica
-EQPA6,Energia Elétrica
+CEBR5,Energia Elétrica
 EQPA7,Energia Elétrica
 ALUP4,Energia Elétrica
+CEBR3,Energia Elétrica
 ALUP11,Energia Elétrica
 EQPA5,Energia Elétrica
 CEBR6,Energia Elétrica
-REDE3,Energia Elétrica
 ALUP3,Energia Elétrica
+REDE3,Energia Elétrica
 AFLT3,Energia Elétrica
 ENGI4,Energia Elétrica
 CPLE3,Energia Elétrica
-ENGI11,Energia Elétrica
 CBEE3,Energia Elétrica
+ENGI11,Energia Elétrica
 ENGI3,Energia Elétrica
 EQTL3,Energia Elétrica
 ENEV3,Energia Elétrica
@@ -186,30 +185,30 @@ HOOT4,Hoteis e Restaurantes
 BSLI3,Intermediários Financeiros
 BSLI4,Intermediários Financeiros
 BRSR6,Intermediários Financeiros
-PINE3,Intermediários Financeiros
 BGIP4,Intermediários Financeiros
+PINE3,Intermediários Financeiros
 BNBR3,Intermediários Financeiros
 PINE4,Intermediários Financeiros
 BRSR5,Intermediários Financeiros
 BRSR3,Intermediários Financeiros
 BMGB4,Intermediários Financeiros
-BAZA3,Intermediários Financeiros
 BBDC3,Intermediários Financeiros
+BAZA3,Intermediários Financeiros
 BGIP3,Intermediários Financeiros
-ABCB4,Intermediários Financeiros
 BBDC4,Intermediários Financeiros
+ABCB4,Intermediários Financeiros
 BMEB3,Intermediários Financeiros
 BBAS3,Intermediários Financeiros
 BRBI11,Intermediários Financeiros
 SANB4,Intermediários Financeiros
-SANB11,Intermediários Financeiros
 SANB3,Intermediários Financeiros
-ITSA4,Intermediários Financeiros
+SANB11,Intermediários Financeiros
 BMEB4,Intermediários Financeiros
+ITSA4,Intermediários Financeiros
 BEES3,Intermediários Financeiros
+BEES4,Intermediários Financeiros
 ITSA3,Intermediários Financeiros
 BMIN4,Intermediários Financeiros
-BEES4,Intermediários Financeiros
 BMIN3,Intermediários Financeiros
 ITUB4,Intermediários Financeiros
 ITUB3,Intermediários Financeiros
@@ -225,27 +224,27 @@ EUCA3,Madeira e Papel
 EUCA4,Madeira e Papel
 SUZB3,Madeira e Papel
 RANI3,Madeira e Papel
-KLBN3,Madeira e Papel
-KLBN4,Madeira e Papel
 KLBN11,Madeira e Papel
+KLBN4,Madeira e Papel
+KLBN3,Madeira e Papel
 TASA3,Máquinas e Equipamentos
 TASA4,Máquinas e Equipamentos
 NORD3,Máquinas e Equipamentos
+BDLL3,Máquinas e Equipamentos
 INEP4,Máquinas e Equipamentos
 INEP3,Máquinas e Equipamentos
-BDLL3,Máquinas e Equipamentos
 AERI3,Máquinas e Equipamentos
 BDLL4,Máquinas e Equipamentos
-ROMI3,Máquinas e Equipamentos
 SHUL4,Máquinas e Equipamentos
+ROMI3,Máquinas e Equipamentos
 EALT3,Máquinas e Equipamentos
 EALT4,Máquinas e Equipamentos
-MTSA4,Máquinas e Equipamentos
 KEPL3,Máquinas e Equipamentos
+MTSA4,Máquinas e Equipamentos
 WEGE3,Máquinas e Equipamentos
 SNSY5,Materiais Diversos
-RAPT3,Material de Transporte
 TUPY3,Material de Transporte
+RAPT3,Material de Transporte
 RAPT4,Material de Transporte
 RCSL3,Material de Transporte
 RCSL4,Material de Transporte
@@ -268,9 +267,9 @@ MAPT3,Outros
 BLUT3,Outros
 BLUT4,Outros
 BRAV3,"Petróleo, Gás e Biocombustíveis"
-AZTE3,"Petróleo, Gás e Biocombustíveis"
-RAIZ4,"Petróleo, Gás e Biocombustíveis"
 CSAN3,"Petróleo, Gás e Biocombustíveis"
+RAIZ4,"Petróleo, Gás e Biocombustíveis"
+AZTE3,"Petróleo, Gás e Biocombustíveis"
 LUPA3,"Petróleo, Gás e Biocombustíveis"
 RPMG3,"Petróleo, Gás e Biocombustíveis"
 OSXB3,"Petróleo, Gás e Biocombustíveis"
@@ -309,8 +308,8 @@ DEXP4,Químicos
 DEXP3,Químicos
 VITT3,Químicos
 UNIP3,Químicos
-UNIP5,Químicos
 UNIP6,Químicos
+UNIP5,Químicos
 QUAL3,Serv.Méd.Hospit. Análises e Diagnósticos
 HAPV3,Serv.Méd.Hospit. Análises e Diagnósticos
 DASA3,Serv.Méd.Hospit. Análises e Diagnósticos
@@ -354,6 +353,7 @@ TXRX4,"Tecidos, Vestuário e Calçados"
 CTSA3,"Tecidos, Vestuário e Calçados"
 CTSA4,"Tecidos, Vestuário e Calçados"
 CTKA4,"Tecidos, Vestuário e Calçados"
+CTKA3,"Tecidos, Vestuário e Calçados"
 TECN3,"Tecidos, Vestuário e Calçados"
 CAMB3,"Tecidos, Vestuário e Calçados"
 VULC3,"Tecidos, Vestuário e Calçados"
